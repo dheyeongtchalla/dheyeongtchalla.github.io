@@ -694,13 +694,11 @@
       };
       var countries = {};
 
-      function flagEmoji(code) {
+      function flagUrl(code) {
         if (!code || code.length !== 2 || code === 'UN') {
-          return '🌐';
+          return '';
         }
-        return code.toUpperCase().replace(/[A-Z]/g, function (letter) {
-          return String.fromCodePoint(letter.charCodeAt(0) + 127397);
-        });
+        return 'https://flagcdn.com/w40/' + code.toLowerCase() + '.png';
       }
 
       function countryFromLocation(location) {
@@ -733,9 +731,21 @@
           var flag = document.createElement('span');
           var name = document.createElement('span');
           var count = document.createElement('strong');
+          var imageUrl = flagUrl(item.code);
           flag.className = 'visitor-country-flag';
           flag.setAttribute('aria-hidden', 'true');
-          flag.textContent = flagEmoji(item.code);
+          if (imageUrl) {
+            var image = document.createElement('img');
+            image.src = imageUrl;
+            image.alt = '';
+            image.loading = 'lazy';
+            image.onerror = function () {
+              this.parentElement.textContent = '🌐';
+            };
+            flag.appendChild(image);
+          } else {
+            flag.textContent = '🌐';
+          }
           name.className = 'visitor-country-name';
           name.textContent = item.name;
           count.textContent = item.count.toLocaleString();
