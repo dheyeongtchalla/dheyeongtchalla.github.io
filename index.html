@@ -3,337 +3,626 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Dhe Yeong Tchalla</title>
-  
-  <!-- Browser tab icon / favicon -->
-  <link rel="icon" type="image/jpeg" href="assets/img/my_profile.jpg">
-  <link rel="apple-touch-icon" href="assets/img/my_profile.jpg">
-  <meta name="description" content="Academic website of Dhe Yeong Tchalla, Ph.D. student in Computer Science at South Dakota State University." />
+  <meta name="theme-color" content="#12365a" />
+  <meta name="description" content="Academic website of Dhe Yeong Tchalla, a Ph.D. student researching networked embodied AI, distributed machine learning, self-improving robotic agents, and wireless multi-agent intelligence at South Dakota State University." />
+  <meta property="og:title" content="Dhe Yeong Tchalla · Ph.D. Student in Computer Science" />
+  <meta property="og:description" content="Dhe Yeong Tchalla researches networked embodied AI, distributed machine learning, self-improving robotic agents, and wireless multi-agent intelligence." />
+  <meta property="og:type" content="website" />
+  <meta property="og:image" content="assets/img/my_profile1.jpg.jpg" />
+  <title>Dhe Yeong Tchalla · Ph.D. Student in Computer Science</title>
+
+  <link rel="icon" type="image/jpeg" href="assets/img/my_profile1.jpg.jpg" />
+  <link rel="apple-touch-icon" href="assets/img/my_profile1.jpg.jpg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="assets/css/style.css" />
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Person",
+    "name": "Dhe Yeong Tchalla",
+    "jobTitle": "Ph.D. Student in Computer Science",
+    "email": "dheyeong.tchalla@sdstate.edu",
+    "affiliation": {
+      "@type": "CollegeOrUniversity",
+      "name": "South Dakota State University"
+    },
+    "url": "https://dheyeongtchalla.github.io/",
+    "sameAs": [
+      "https://scholar.google.com/citations?user=ip71QZsAAAAJ&hl=en",
+      "https://github.com/dheyeongtchalla",
+      "https://orcid.org/0009-0000-9439-4829",
+      "https://www.linkedin.com/in/dhe-yeong-tchalla-3b57208a/"
+    ]
+  }
+  </script>
 </head>
+
 <body>
-  <header class="topbar">
-    <nav class="nav">
-      <a class="brand" href="#home">Dhe Yeong Tchalla</a>
+  <a class="skip-link" href="#main-content">Skip to content</a>
+
+  <header class="site-header">
+    <nav class="nav-shell" aria-label="Primary navigation">
+      <a class="wordmark" href="#top" aria-label="Dhe Yeong Tchalla home">
+        <span class="wordmark-mark" aria-hidden="true"></span>
+        <span>Dhe Yeong Tchalla</span>
+      </a>
+
       <div class="nav-links">
         <a href="#about">About</a>
         <a href="#news">News</a>
         <a href="#research">Research</a>
         <a href="#publications">Publications</a>
-        <a href="#projects">Projects</a>
-        <a href="#experience">Experience</a>
+        <a href="#infrastructure">Testbed</a>
+        <a href="#background">Background</a>
         <a href="#teaching">Teaching</a>
         <a href="#service">Service</a>
-        <a href="assets/files/Dhe_Yeong_Tchalla_CV.pdf" target="_blank">CV</a>
+        <a href="#visitors">Visitors</a>
+        <a class="nav-cv" href="assets/files/Dhe_Yeong_Tchalla_CV.pdf" target="_blank" rel="noopener">CV <span aria-hidden="true">↗</span></a>
       </div>
     </nav>
   </header>
 
-  <main id="home" class="page">
-    <aside class="sidebar">
-      <div class="profile-card">
-        <!--<div class="avatar">DY</div> -->
-        <img class="avatar-img" src="assets/img/my_profile.jpg" alt="Dhe Yeong Tchalla">
-        <h1>Dhe Yeong Tchalla</h1>
-        <p class="role">Ph.D. Student in Computer Science</p>
-        <p class="institution">South Dakota State University</p>
-        <p class="location">Brookings, South Dakota, USA</p>
-
-        <div class="chips">
-          <span>Computer Vision</span>
-          <span>Robotics</span>
-          <span>RGB-D Sensing</span>
-          <span>Federated Learning</span>
-          <span>Multi-Agent AI</span>
-        </div>
-
-        <div class="contact-list">
-          <a href="mailto:dheyeongtchalla@gmail.com">✉ Email</a>
-          <a href="https://github.com/dheyeongtchalla" target="_blank">⌘ GitHub</a>
-          <a href="https://www.linkedin.com/in/dhe-yeong-tchalla-3b57208a/" target="_blank">in LinkedIn</a>
-          <a href="https://scholar.google.com/citations?user=ip71QZsAAAAJ" target="_blank">🎓 Google Scholar</a>
-          <a href="https://orcid.org/0009-0000-9439-4829" target="_blank">🆔 ORCID</a>
-          
-          <!--<a href="assets/files/Dhe_Yeong_Tchalla_CV.pdf" target="_blank">⬇ Download CV</a> -->
-        </div>
-        
-        <div class="sidebar-box">
-          <h3>🌍 Visitors</h3>
-
-          <div class="visitor-map">
-            <script 
-              type="text/javascript" 
-              id="mapmyvisitors" 
-              src="https://mapmyvisitors.com/map.js?d=oJWiLhPomd3az_WXEU7Akk9vpFpbz7XXuJFgW2p4eR8&cl=ffffff&w=a">
-            </script>
-          </div>
-
-          <div class="visitor-map-globe">
-            <script type="text/javascript" id="mmvst_globe" src="//mapmyvisitors.com/globe.js?d=8epoyCWrxr6sVQIlI3SgKdz6YfoxaQm78YMObc6ge5o"></script>
-          </div>
-        </div>
-        </div>
-      </div>
-    </aside>
-
-    <section class="content">
-      <section id="about" class="hero section">
-        <p class="eyebrow">Academic Research Portfolio</p>
-        <h2>Building practical AI perception systems for robotics, autonomous systems, and intelligent sensing.</h2>
-        <p>
-          I am a Ph.D. student in Computer Science at South Dakota State University. My research interests are in computer vision for robotics and autonomous systems, distributed and Federated Learning, and multi-agent AI systems.
+  <main id="main-content" class="site-main">
+    <section id="top" class="hero" aria-labelledby="hero-title">
+      <div class="hero-copy">
+        <p class="kicker">Computer Science researcher</p>
+        <h1 id="hero-title">Networked embodied AI for <span>real-world systems.</span></h1>
+        <p class="hero-lede">
+          I am a Ph.D. student in Computer Science at South Dakota State University. I work on distributed learning, robotic agents, and wireless coordination for networked embodied-AI systems.
         </p>
-        <p>
-          My recent work focuses on AI-based sensing, automation, and real-world perception pipelines. I have worked on RGB-D phenotyping platforms, semantic segmentation for crop disease analysis, real-time seed identification with GPS-based spatial mapping, and AI-based automation systems.
-        </p>
+
         <div class="hero-actions">
-          <a class="button primary" href="#projects">View Projects</a>
-          <a class="button" href="#publications">Publications</a>
+          <a class="button button-primary" href="#publications">View publications <span aria-hidden="true">↓</span></a>
+          <a class="button button-secondary" href="assets/files/Dhe_Yeong_Tchalla_CV.pdf" target="_blank" rel="noopener">Download CV <span aria-hidden="true">↗</span></a>
         </div>
-      </section>
 
-      <section id="news" class="section">
-        <h2>🔥 News</h2>
-      
-        <ul class="timeline-list">
-          <li>
-            <strong>Aug. 2026:</strong> Our paper
-            <!--<a href="https://arxiv.org/abs/2608.07730" target="_blank">-->
-              <em>FedSceneX:</em> Time-to-Target Orchestration for Same-Scene Multimodal Federated Edge Learning
-            <!--</a>-->
-              was released as a <a href="https://arxiv.org/abs/2608.07730" target="_blank"> <em>preprint on arXiv.</em>
-            </a>
-          </li>
-      
-          <li>
-            <strong>Jan. 2026:</strong> Started Ph.D. in Computer Science at South Dakota State University.
-          </li>
-      
-          <li>
-            <strong>Nov. 2025:</strong> Completed M.S. in Computer Science at South Dakota State University.
-          </li>
-      
-          <li>
-            <strong>2025:</strong> Published
-            <em>ST-Hybrid: Dynamic Graph Learning with Multi-Scale Spatio-Temporal Attention for Traffic Forecasting</em>.
-          </li>
-      
-          <li>
-            <strong>2025:</strong> Worked as AI Research Assistant in the Machine Vision and Optical Sensor Lab.
-          </li>
-      
-          <li>
-            <strong>2025:</strong> Designed RGB-D phenotyping platform components and deep-learning segmentation pipelines.
-          </li>
-        </ul>
-      </section>
+        <dl class="hero-facts" aria-label="Research profile">
+          <div>
+            <dt>Based at</dt>
+            <dd>South Dakota State University</dd>
+          </div>
+          <div>
+            <dt>Location</dt>
+            <dd>Brookings, South Dakota</dd>
+          </div>
+          <div>
+            <dt>Focus</dt>
+            <dd>Embodied AI · Distributed ML · Wireless Agents</dd>
+          </div>
+        </dl>
+      </div>
 
-      <section id="research" class="section">
-        <h2>Research Interests</h2>
-        <div class="grid interests">
-          <div class="card"><h3>Computer Vision for Robotics</h3><p>Perception methods for autonomous robots operating in real-world environments.</p></div>
-          <div class="card"><h3>RGB-D Sensing</h3><p>Sensor integration, depth data processing, and stable measurement pipelines.</p></div>
-          <div class="card"><h3>Autonomous Systems</h3><p>Reliable, efficient AI systems for unmanned ground vehicles and aerial systems.</p></div>
-          <div class="card"><h3>Distributed & Federated Learning</h3><p>Learning systems across heterogeneous devices, clients, and data sources.</p></div>
-          <div class="card"><h3>Multi-Agent AI Systems</h3><p>Planner, executor, verifier, and supervisor frameworks for automation.</p></div>
-          <div class="card"><h3>AI for Agriculture</h3><p>Smart sensing, crop image analysis, and plant trait extraction.</p></div>
+      <aside class="hero-profile" aria-label="Profile details">
+        <div class="portrait-frame">
+          <img src="assets/img/my_profile1.jpg.jpg" alt="Portrait of Dhe Yeong Tchalla" />
+          <span class="portrait-label">Dhe Yeong Tchalla</span>
         </div>
-      </section>
+        <div class="profile-summary">
+          <p class="profile-role">Ph.D. Student · Computer Science</p>
+          <p class="profile-school">South Dakota State University</p>
+          <div class="profile-links">
+            <a href="mailto:dheyeong.tchalla@sdstate.edu"><span aria-hidden="true">✉</span> Email</a>
+            <a href="https://scholar.google.com/citations?user=ip71QZsAAAAJ&hl=en" target="_blank" rel="noopener"><span aria-hidden="true">↗</span> Google Scholar</a>
+            <a href="https://github.com/dheyeongtchalla" target="_blank" rel="noopener"><span aria-hidden="true">↗</span> GitHub</a>
+            <a href="https://orcid.org/0009-0000-9439-4829" target="_blank" rel="noopener"><span aria-hidden="true">↗</span> ORCID</a>
+          </div>
+        </div>
+      </aside>
+    </section>
 
-      <section id="education" class="section">
-        <h2>Education</h2>
-        <div class="entry">
-          <h3>South Dakota State University</h3>
-          <p><strong>Ph.D. in Computer Science</strong> · Jan. 2026 – Present</p>
+    <section id="about" class="content-section about-section" aria-labelledby="about-title">
+      <div class="section-rail">
+        <p class="section-number">01</p>
+        <p class="section-label">About me</p>
+      </div>
+      <div class="section-body narrow-body">
+        <h2 id="about-title">Networked embodied AI in physical environments.</h2>
+        <p class="lead-paragraph">
+          I am currently working toward the Ph.D. degree in Computer Science at South Dakota State University. My research interests center on networked embodied AI, with an emphasis on distributed machine learning, self-improving robotic agents, and wireless multi-agent intelligence.
+        </p>
+        <p>
+          My work examines how robots and edge devices can learn from local observations, exchange information, and adapt to changing conditions. I am interested in the algorithms and systems that make this coordination reliable.
+        </p>
+        <div class="research-interests">
+          <p class="mini-label">Research interests</p>
+          <div class="tag-list">
+            <span>Networked Embodied AI</span>
+            <span>Distributed Machine Learning</span>
+            <span>Self-Improving Robotic Agents</span>
+            <span>Wireless Multi-Agent Intelligence</span>
+            <span>Edge AI Systems</span>
+            <span>Computer Vision &amp; Sensing</span>
+          </div>
         </div>
-        <div class="entry">
-          <h3>South Dakota State University</h3>
-          <p><strong>M.S. in Computer Science</strong> · Aug. 2023 – Nov. 2025</p>
-          <p>Thesis: <em>ST-Hybrid: Dynamic Graph Learning with Multi-Scale Spatio-Temporal Attention for Traffic Forecasting</em>.</p>
-        </div>
-        <div class="entry">
-          <h3>Sun Moon University, South Korea</h3>
-          <p><strong>B.S. in Computer Science</strong> · Mar. 2019 – Feb. 2023</p>
-        </div>
-      </section>
-
-
-      <section id="publications" class="section">
-        <h2>📚 Selected Publications</h2>
-      
-        <ol class="pub-list">
-      
-          <li>
-            <strong>Dhe Yeong Tchalla, Beining Wu, Jun Huang, Shuyang Gu, and Qiang Duan.</strong>
-            <a href="https://arxiv.org/abs/2608.07730" target="_blank">
-              <em>FedSceneX: Time-to-Target Orchestration for Same-Scene Multimodal Federated Edge Learning.</em>
-            </a>
-            arXiv preprint arXiv:2608.07730, 2026.
-          </li>
-      
-          <li>
-            <strong>Dhe Yeong Tchalla.</strong>
-            <em>ST-Hybrid: Dynamic Graph Learning with Multi-Scale Spatio-Temporal Attention for Traffic Forecasting.</em>
-            ACR 2025. Published.
-          </li>
-      
-          <li>
-            <strong>Pappy Yadav, ..., Dhe Yeong Tchalla, et al.</strong>
-            <em>AI-driven Web Application for Early Detection of Sudden Death Syndrome (SDS) in Soybean Leaves Using Hyperspectral Images and Genetic Algorithm.</em>
-            Published.
-          </li>
-      
-          <li>
-            <strong>Dhe Yeong Tchalla, et al.</strong>
-            <em>3D Phenotyping of Soybean with AI, RGB-D Sensor and PhenAI-Bot in Greenhouse.</em>
-            Manuscript in preparation, 2026.
-          </li>
-      
-        </ol>
-      </section>
-
-
-      <section id="projects" class="section">
-        <h2>Selected Research Projects</h2>
-        <div class="grid projects">
-          <article class="project-card">
-            <div class="project-image">RGB-D</div>
-            <h3>Autonomous RGB-D Phenotyping Platform</h3>
-            <p>Designed core components of an autonomous RGB-D phenotyping platform and integrated synchronized RGB-D sensors to improve trait-estimation stability.</p>
-            <p class="tags">RGB-D · Robotics · Computer Vision</p>
-          </article>
-          <article class="project-card">
-            <div class="project-image">SEG</div>
-            <h3>Wheat Disease Semantic Segmentation</h3>
-            <p>Trained and optimized U-Net-based segmentation pipelines for wheat disease analysis and crop health monitoring.</p>
-            <p class="tags">Segmentation · PyTorch · Agriculture AI</p>
-          </article>
-          <article class="project-card">
-            <div class="project-image">GPS</div>
-            <h3>Real-Time Seed Identification</h3>
-            <p>Developed a YOLOv9-based real-time seed identification model with GPS-based spatial mapping.</p>
-            <p class="tags">Detection · GPS · Real-Time AI</p>
-          </article>
-          <article class="project-card">
-            <div class="project-image">ST</div>
-            <h3>ST-Hybrid Traffic Forecasting</h3>
-            <p>Developed a dynamic graph learning model with multi-scale spatio-temporal attention for traffic forecasting.</p>
-            <p class="tags">Graph Learning · Forecasting · Attention</p>
-          </article>
-          <article class="project-card">
-            <div class="project-image">MA</div>
-            <h3>Multi-Agent Android UI Automation</h3>
-            <p>Built a Planner/Executor/Verifier/Supervisor system for autonomous Android UI testing using Python, ADB, OpenCV, and GPT APIs.</p>
-            <p class="tags">Multi-Agent AI · OpenCV · Automation</p>
-          </article>
-          <article class="project-card">
-            <div class="project-image">MCP</div>
-            <h3>Intelligent Research Assistant with MCP</h3>
-            <p>Developed a multi-agent research assistant with semantic search over academic papers and documentation.</p>
-            <p class="tags">MCP · RAG · FastAPI</p>
-          </article>
-        </div>
-      </section>
-
-      <section id="experience" class="section">
-        <h2>Research Experience</h2>
-        <div class="entry">
-          <h3>AI Research Assistant</h3>
-          <p><strong>Machine Vision and Optical Sensor Lab, South Dakota State University</strong> · Sep. 2025 – Nov. 2025</p>
-          <ul>
-            <li>Conducted research on AI-based sensing and automation using robotics, unmanned ground vehicles, and unmanned aerial systems.</li>
-            <li>Developed C, C++, and Python scripts for processing RGB, multispectral, and hyperspectral crop imagery.</li>
-            <li>Collaborated on algorithm development, experimental testing, and automation workflows.</li>
-          </ul>
-        </div>
-        <div class="entry">
-          <h3>AI Research Intern</h3>
-          <p><strong>Machine Vision and Optical Sensor Lab, South Dakota State University</strong> · May 2025 – Aug. 2025</p>
-          <ul>
-            <li>Designed core components of an autonomous RGB-D phenotyping platform.</li>
-            <li>Integrated synchronized RGB-D sensors to improve measurement stability.</li>
-            <li>Implemented deep-learning segmentation and morphology pipelines for plant trait extraction.</li>
-            <li>Conducted comparative model evaluations and error analyses for deployment suitability.</li>
-          </ul>
-        </div>
-        <div class="entry">
-          <h3>Student Researcher</h3>
-          <p><strong>Raven Precision Agriculture Center, South Dakota State University</strong> · Oct. 2023 – Apr. 2025</p>
-          <ul>
-            <li>Developed a YOLOv9-based model for real-time seed identification with GPS-based spatial mapping.</li>
-            <li>Trained and optimized a U-Net variant for semantic segmentation of wheat diseases.</li>
-            <li>Engineered and launched an internal web platform to showcase research projects and improve lab visibility.</li>
-          </ul>
-        </div>
-      </section>
-
-      <section id="teaching" class="section">
-        <h2>🎓 Teaching</h2>
-      
-        <div class="entry">
-          <h3>Teaching Assistant</h3>
-          <p>
-            <strong>CSC 474/574: Computer Networks</strong><br>
-            South Dakota State University · Spring 2026
-          </p>
-      
-          <ul>
-            <li>Assisted with grading, course activities, and student support in computer networking.</li>
-          </ul>
-          <p>
-            <strong>CSC 150-S05: Computer Science I</strong><br>
-            South Dakota State University · Fall 2026
-          </p>
-      
-          <ul>
-            <li>Assisted with grading, course activities, and student support.</li>
-          </ul>
-          <p>
-            <strong>CSC 250-S01: Computer Science II</strong><br>
-            South Dakota State University · Fall 2026
-          </p>
-      
-          <ul>
-            <li>Assisted with grading, course activities, and student support.</li>
-          </ul>
-        </div>
-      </section>
-      
-      
-      <section id="service" class="section">
-      <h2>🤝 Academic Service</h2>
-    
-      <div class="entry">
-        <h3>Journal Reviewer</h3>
-        <ul>
-          <li><strong>IEEE Network</strong>, 2026 – Present</li>
-          <li><strong>IEEE Internet of Things Journal</strong>, 2026 – Present</li>
-          <li><strong>Digital Communications and Networks</strong>, 2026 – Present</li>
-          <li><strong>IET Wireless Sensor Systems</strong></li>
-          <li><strong>International Journal of Electrical and Computer Engineering Systems (IJECES)</strong></li>
-          <!--<li><strong>IEEE Transactions on Mobile Computing</strong>, 2027 – Present</li>>-->
-        </ul>
       </div>
     </section>
-      
-      <section id="skills" class="section">
-        <h2>Technical Skills</h2>
-        <div class="skill-cloud">
-          <span>Python</span><span>Java</span><span>JavaScript</span><span>SQL</span><span>C/C++</span><span>C#</span>
-          <span>PyTorch</span><span>TensorFlow</span><span>OpenCV</span><span>scikit-learn</span><span>Deep Learning</span><span>Computer Vision</span>
-          <span>RGB-D Sensing</span><span>Sensor Integration</span><span>UGV/UAS</span><span>React</span><span>Next.js</span><span>Node.js</span>
-          <span>FastAPI</span><span>Docker</span><span>Git</span><span>Linux</span><span>PostgreSQL</span><span>AWS</span>
-        </div>
-      </section>
 
-      <footer class="footer">
-        <p>© <span id="year"></span> Dhe Yeong Tchalla. Built with GitHub Pages.</p>
-      </footer>
+    <section id="news" class="content-section" aria-labelledby="news-title">
+      <div class="section-rail">
+        <p class="section-number">02</p>
+        <p class="section-label">News</p>
+      </div>
+      <div class="section-body">
+        <div class="section-heading">
+          <div>
+            <h2 id="news-title">Recent updates</h2>
+            <p>Milestones and recent research activity.</p>
+          </div>
+        </div>
+
+        <div class="news-list">
+          <article class="news-item">
+            <time datetime="2026-08-07">AUG 7, 2026</time>
+            <div>
+              <span class="status status-preprint">Preprint</span>
+              <p>Released <a href="https://arxiv.org/abs/2608.07730" target="_blank" rel="noopener"><em>FedSceneX: Time-to-Target Orchestration for Same-Scene Multimodal Federated Edge Learning</em></a> on arXiv.</p>
+            </div>
+          </article>
+          <article class="news-item">
+            <time datetime="2026-01">JAN 2026</time>
+            <div>
+              <span class="status status-milestone">Milestone</span>
+              <p>Started the Ph.D. program in Computer Science at South Dakota State University.</p>
+            </div>
+          </article>
+          <article class="news-item">
+            <time datetime="2025-12">DEC 2025</time>
+            <div>
+              <span class="status status-published">Published</span>
+              <p><a href="https://doi.org/10.1145/3787594.3787597" target="_blank" rel="noopener"><em>ST-Hybrid: Dynamic Graph Learning with Multi-Scale Spatio-Temporal Attention for Traffic Forecasting</em></a> appeared in ACM SIGAPP Applied Computing Review.</p>
+            </div>
+          </article>
+          <article class="news-item">
+            <time datetime="2025-07">JUL 2025</time>
+            <div>
+              <span class="status status-preprint">Preprint</span>
+              <p>Co-authored an arXiv preprint on early detection of soybean Sudden Death Syndrome using hyperspectral images and genetic algorithms.</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="research" class="content-section" aria-labelledby="research-title">
+      <div class="section-rail">
+        <p class="section-number">03</p>
+        <p class="section-label">Research</p>
+      </div>
+      <div class="section-body">
+        <div class="section-heading">
+          <div>
+            <h2 id="research-title">Research themes</h2>
+            <p>Learning, communication, and autonomy for networked machines.</p>
+          </div>
+        </div>
+
+        <div class="research-grid">
+          <article class="theme-card">
+            <p class="card-index">01 / 03</p>
+            <h3>Networked embodied AI</h3>
+            <p>Intelligent agents that connect perception, learning, communication, and physical action across real-world environments.</p>
+            <p class="card-keywords">Embodied AI · Robotics · Edge Systems</p>
+          </article>
+          <article class="theme-card">
+            <p class="card-index">02 / 03</p>
+            <h3>Distributed machine learning</h3>
+            <p>Learning and coordination methods that allow heterogeneous devices and agents to train, adapt, and share knowledge efficiently.</p>
+            <p class="card-keywords">Distributed ML · Federated Learning · Edge AI</p>
+          </article>
+          <article class="theme-card">
+            <p class="card-index">03 / 03</p>
+            <h3>Self-improving wireless agents</h3>
+            <p>Wireless multi-agent intelligence for robotic systems that coordinate, learn from experience, and improve over time.</p>
+            <p class="card-keywords">Self-improving Agents · Wireless AI · Coordination</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="publications" class="content-section publications-section" aria-labelledby="publications-title">
+      <div class="section-rail">
+        <p class="section-number">04</p>
+        <p class="section-label">Publications</p>
+      </div>
+      <div class="section-body">
+        <div class="section-heading publications-heading">
+          <div>
+            <h2 id="publications-title">Articles, preprints, and thesis work</h2>
+            <p>Publication status and venue are listed for each work.</p>
+          </div>
+          <a class="text-link" href="https://scholar.google.com/citations?user=ip71QZsAAAAJ&hl=en" target="_blank" rel="noopener">Full list on Google Scholar <span aria-hidden="true">↗</span></a>
+        </div>
+
+        <div class="publication-group">
+          <div class="group-heading">
+            <h3>Journal article</h3>
+            <span>01</span>
+          </div>
+          <article class="publication featured-publication">
+            <figure class="publication-figure">
+              <span class="figure-badge figure-badge-published" aria-hidden="true">ACM SIGAPP ACR · 2025</span>
+              <img src="assets/img/papers/st-hybrid-architecture.png" alt="ST-Hybrid architecture from the paper, showing temporal blocks, adaptive graph convolution, multi-scale temporal attention, and multi-head spatial attention" />
+            </figure>
+            <div class="publication-content">
+              <div class="publication-number">01</div>
+              <div class="publication-meta">
+                <span class="status status-published">Published</span>
+                <span class="publication-venue">ACM SIGAPP Applied Computing Review</span>
+                <span class="publication-year">2025</span>
+              </div>
+              <h4><a href="https://doi.org/10.1145/3787594.3787597" target="_blank" rel="noopener">ST-Hybrid: Dynamic Graph Learning with Multi-Scale Spatio-Temporal Attention for Traffic Forecasting</a></h4>
+              <p class="authors"><strong>Dhe Yeong Tchalla</strong></p>
+              <div class="publication-links">
+                <a href="https://doi.org/10.1145/3787594.3787597" target="_blank" rel="noopener">Publisher / DOI <span aria-hidden="true">↗</span></a>
+                <a href="https://dl.acm.org/doi/pdf/10.1145/3787594.3787597" target="_blank" rel="noopener">PDF <span aria-hidden="true">↗</span></a>
+              </div>
+            </div>
+          </article>
+        </div>
+
+        <div class="publication-group">
+          <div class="group-heading">
+            <h3>Preprint</h3>
+            <span>01</span>
+          </div>
+          <article class="publication">
+            <figure class="publication-figure">
+              <span class="figure-badge figure-badge-preprint" aria-hidden="true">IPCCC 2026 · Preprint</span>
+              <img src="assets/img/papers/fedscenex-architecture.png" alt="FedSceneX architecture showing private multimodal encoders, a shared adapter, shared head, and communication contracts" />
+            </figure>
+            <div class="publication-content">
+              <div class="publication-number">02</div>
+              <div class="publication-meta">
+                <span class="status status-preprint">arXiv preprint</span>
+                <span class="publication-venue">45th IEEE International Performance Computing and Communications Conference (IPCCC 2026)</span>
+                <span class="publication-year">Aug 7, 2026</span>
+              </div>
+              <h4><a href="https://arxiv.org/abs/2608.07730" target="_blank" rel="noopener">FedSceneX: Time-to-Target Orchestration for Same-Scene Multimodal Federated Edge Learning</a></h4>
+              <p class="authors"><strong>Dhe Yeong Tchalla</strong>, Beining Wu, Jun Huang, Shuyang Gu, and Qiang Duan</p>
+              <div class="publication-links">
+                <a href="https://arxiv.org/abs/2608.07730" target="_blank" rel="noopener">Public preprint <span aria-hidden="true">↗</span></a>
+              </div>
+            </div>
+          </article>
+        </div>
+
+        <div class="publication-group">
+          <div class="group-heading">
+            <h3>Preprint</h3>
+            <span>01</span>
+          </div>
+          <article class="publication">
+            <figure class="publication-figure">
+              <span class="figure-badge figure-badge-preprint" aria-hidden="true">arXiv · Preprint</span>
+              <img src="assets/img/papers/sds-workflow.png" alt="Soybean Sudden Death Syndrome detection workflow using hyperspectral imaging, genetic algorithm band selection, CNN features, and classifiers" />
+            </figure>
+            <div class="publication-content">
+              <div class="publication-number">03</div>
+              <div class="publication-meta">
+                <span class="status status-preprint">Preprint</span>
+                <span class="publication-venue">arXiv</span>
+                <span class="publication-year">2025</span>
+              </div>
+              <h4><a href="https://arxiv.org/abs/2507.03198" target="_blank" rel="noopener">AI-driven Web Application for Early Detection of Sudden Death Syndrome (SDS) in Soybean Leaves Using Hyperspectral Images and Genetic Algorithm</a></h4>
+              <p class="authors">Pappu Kumar Yadav, Rishik Aggarwal, Supriya Paudel, Amee Parmar, Hasan Mirzakhaninafchi, Zain Ul Abideen Usmani, <strong>Dhe Yeong Tchalla</strong>, et al.</p>
+              <div class="publication-links">
+                <a href="https://arxiv.org/abs/2507.03198" target="_blank" rel="noopener">Read on arXiv <span aria-hidden="true">↗</span></a>
+              </div>
+            </div>
+          </article>
+        </div>
+
+        <div class="publication-group">
+          <div class="group-heading">
+            <h3>Master's thesis</h3>
+            <span>01</span>
+          </div>
+          <article class="publication">
+            <figure class="publication-figure">
+              <span class="figure-badge figure-badge-thesis" aria-hidden="true">SDSU Thesis · 2025</span>
+              <img src="assets/img/papers/st-hybrid-architecture.png" alt="ST-Hybrid architecture from the paper, showing temporal blocks, adaptive graph convolution, multi-scale temporal attention, and multi-head spatial attention" />
+            </figure>
+            <div class="publication-content">
+              <div class="publication-number">04</div>
+              <div class="publication-meta">
+                <span class="status status-thesis">Thesis</span>
+                <span class="publication-venue">South Dakota State University</span>
+                <span class="publication-year">2025</span>
+              </div>
+              <h4><a href="https://openprairie.sdstate.edu/etd2/1872/" target="_blank" rel="noopener">ST-Hybrid: Dynamic Graph Learning with Multi-Scale Spatio-Temporal Attention for Traffic Forecasting</a></h4>
+              <p class="authors"><strong>Dhe Yeong Ewaza Tchalla</strong> · M.S. thesis</p>
+              <div class="publication-links">
+                <a href="https://openprairie.sdstate.edu/etd2/1872/" target="_blank" rel="noopener">Open PRAIRIE record <span aria-hidden="true">↗</span></a>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="projects" class="content-section" aria-labelledby="projects-title">
+      <div class="section-rail">
+        <p class="section-number">05</p>
+        <p class="section-label">Projects</p>
+      </div>
+      <div class="section-body">
+        <div class="section-heading">
+          <div>
+            <h2 id="projects-title">Research projects</h2>
+            <p>Systems and applications developed through research projects.</p>
+          </div>
+        </div>
+
+        <div class="project-grid">
+          <article class="project-card">
+            <div class="project-topline"><span>01</span><span>Robotics · Vision</span></div>
+            <h3>Autonomous RGB-D phenotyping platform</h3>
+            <p>Designed core components of an autonomous RGB-D platform and integrated synchronized sensors for more stable plant-trait estimation.</p>
+            <p class="project-tags">RGB-D · Sensor integration · Trait extraction</p>
+          </article>
+          <article class="project-card">
+            <div class="project-topline"><span>02</span><span>Hyperspectral AI</span></div>
+            <h3>Early soybean disease detection</h3>
+            <p>Built an AI-driven workflow that combines informative wavelength selection, spatial-spectral features, and classical machine learning for early SDS diagnosis.</p>
+            <p class="project-tags">Hyperspectral · Genetic algorithms · Web app</p>
+          </article>
+          <article class="project-card">
+            <div class="project-topline"><span>03</span><span>Computer Vision</span></div>
+            <h3>Crop disease segmentation</h3>
+            <p>Developed and evaluated U-Net-based semantic segmentation pipelines for wheat disease analysis and crop-health monitoring.</p>
+            <p class="project-tags">Segmentation · PyTorch · Agriculture AI</p>
+          </article>
+          <article class="project-card">
+            <div class="project-topline"><span>04</span><span>Graph Learning</span></div>
+            <h3>ST-Hybrid traffic forecasting</h3>
+            <p>Developed a dynamic graph learning model with multi-scale temporal attention for reliable, real-time traffic forecasting.</p>
+            <p class="project-tags">Dynamic graphs · Forecasting · Attention</p>
+          </article>
+          <article class="project-card">
+            <div class="project-topline"><span>05</span><span>Autonomy · Mapping</span></div>
+            <h3>Real-time seed identification</h3>
+            <p>Created a YOLOv9-based seed identification pipeline with GPS-based spatial mapping for field and laboratory automation.</p>
+            <p class="project-tags">Detection · GPS · Real-time AI</p>
+          </article>
+          <article class="project-card">
+            <div class="project-topline"><span>06</span><span>Agentic Automation</span></div>
+            <h3>Multi-agent Android UI automation</h3>
+            <p>Built a Planner, Executor, Verifier, and Supervisor workflow for autonomous Android UI testing with Python, ADB, OpenCV, and GPT APIs.</p>
+            <p class="project-tags">Multi-agent AI · OpenCV · Automation</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="infrastructure" class="content-section infrastructure-section" aria-labelledby="infrastructure-title">
+      <div class="section-rail">
+        <p class="section-number">06</p>
+        <p class="section-label">Infrastructure</p>
+      </div>
+      <div class="section-body">
+        <div class="section-heading">
+          <div>
+            <h2 id="infrastructure-title">Experimental infrastructure</h2>
+            <p>An indoor platform for multi-robot experiments.</p>
+          </div>
+        </div>
+
+        <div class="testbed-layout">
+          <div class="testbed-media">
+            <video controls playsinline preload="metadata" poster="assets/img/testbed/robotics-testbed-poster.jpg">
+              <source src="assets/media/robotics-testbed.mp4" type="video/mp4" />
+              Your browser does not support embedded video. <a href="assets/media/robotics-testbed.mp4">Open the testbed clip</a>.
+            </video>
+            <div class="testbed-media-footer">
+              <span>Testbed footage</span>
+              <span>30 seconds · 16:9</span>
+            </div>
+          </div>
+
+          <div class="testbed-copy">
+            <p class="mini-label">Networked embodied AI</p>
+            <h3>Indoor road-network platform for robot evaluation.</h3>
+            <p>This indoor multi-robot testbed provides a repeatable setting for studying perception, road-network navigation, coordination, and learning under real-world constraints. The clip shows mobile robots operating on a marked course from an overhead view.</p>
+            <div class="testbed-tags" aria-label="Testbed capabilities">
+              <span>Mobile robots</span>
+              <span>Road-network navigation</span>
+              <span>Embodied AI</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="background" class="content-section" aria-labelledby="background-title">
+      <div class="section-rail">
+        <p class="section-number">07</p>
+        <p class="section-label">Background</p>
+      </div>
+      <div class="section-body">
+        <div class="section-heading">
+          <div>
+            <h2 id="background-title">Education &amp; experience</h2>
+            <p>Education and research experience.</p>
+          </div>
+        </div>
+
+        <div class="background-grid">
+          <div>
+            <p class="mini-label">Education</p>
+            <div class="timeline-entry">
+              <span class="timeline-year">2026 — present</span>
+              <h3>Ph.D. in Computer Science</h3>
+              <p>South Dakota State University</p>
+            </div>
+            <div class="timeline-entry">
+              <span class="timeline-year">2023 — 2025</span>
+              <h3>M.S. in Computer Science</h3>
+              <p>South Dakota State University</p>
+              <p class="timeline-note">Thesis: <em>ST-Hybrid: Dynamic Graph Learning with Multi-Scale Spatio-Temporal Attention for Traffic Forecasting.</em></p>
+            </div>
+            <div class="timeline-entry">
+              <span class="timeline-year">2019 — 2023</span>
+              <h3>B.S. in Computer Science</h3>
+              <p>Sun Moon University · South Korea</p>
+            </div>
+          </div>
+
+          <div>
+            <p class="mini-label">Research experience</p>
+            <div class="timeline-entry">
+              <span class="timeline-year">Sep. 2025 — Nov. 2025</span>
+              <h3>AI Research Assistant</h3>
+              <p>Machine Vision and Optical Sensor Lab · SDSU</p>
+              <p class="timeline-note">AI-based sensing, robotics, crop imagery, and automation workflows.</p>
+            </div>
+            <div class="timeline-entry">
+              <span class="timeline-year">May 2025 — Aug. 2025</span>
+              <h3>AI Research Intern</h3>
+              <p>Machine Vision and Optical Sensor Lab · SDSU</p>
+              <p class="timeline-note">RGB-D phenotyping, sensor integration, segmentation, and plant-trait extraction.</p>
+            </div>
+            <div class="timeline-entry">
+              <span class="timeline-year">Oct. 2023 — Apr. 2025</span>
+              <h3>Student Researcher</h3>
+              <p>Raven Precision Agriculture Center · SDSU</p>
+              <p class="timeline-note">Seed identification, wheat disease segmentation, and research web platforms.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="teaching" class="content-section" aria-labelledby="teaching-title">
+      <div class="section-rail">
+        <p class="section-number">08</p>
+        <p class="section-label">Teaching</p>
+      </div>
+      <div class="section-body">
+        <div class="section-heading">
+          <div>
+            <h2 id="teaching-title">Teaching &amp; mentoring</h2>
+            <p>Teaching assistantships at South Dakota State University.</p>
+          </div>
+        </div>
+
+        <div class="teaching-grid">
+          <article class="teaching-card">
+            <p class="course-code">CSC 474/574 · Spring 2026</p>
+            <h3>Computer Networks</h3>
+            <p>Teaching Assistant at South Dakota State University, supporting grading, course activities, and student learning.</p>
+          </article>
+          <article class="teaching-card">
+            <p class="course-code">CSC 150-S05 · Fall 2026</p>
+            <h3>Computer Science I</h3>
+            <p>Teaching Assistant supporting grading, class activities, and student questions.</p>
+          </article>
+          <article class="teaching-card">
+            <p class="course-code">CSC 250-S01 · Fall 2026</p>
+            <h3>Computer Science II</h3>
+            <p>Teaching Assistant supporting grading, class activities, and student questions.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="service" class="content-section" aria-labelledby="service-title">
+      <div class="section-rail">
+        <p class="section-number">09</p>
+        <p class="section-label">Service</p>
+      </div>
+      <div class="section-body">
+        <div class="section-heading">
+          <div>
+            <h2 id="service-title">Academic service</h2>
+            <p>Peer review and research community service.</p>
+          </div>
+        </div>
+
+        <div class="service-panel">
+          <div>
+            <p class="mini-label">Journal reviewer</p>
+            <p class="service-intro">I serve as a reviewer for journals covering machine learning, communications, sensing, and intelligent systems.</p>
+          </div>
+          <div class="venue-groups">
+            <div class="venue-group">
+              <h3>IEEE Journals</h3>
+              <ul class="venue-list">
+                <li>IEEE Transactions on Cognitive Communications and Networking (TCCN)</li>
+                <li>IEEE Network Magazine</li>
+                <li>IEEE Internet of Things Journal (IoTJ)</li>
+              </ul>
+            </div>
+            <div class="venue-group">
+              <h3>Other Journals</h3>
+              <ul class="venue-list">
+                <li>International Journal of Electrical and Computer Engineering Systems (IJECES)</li>
+                <li>ICT Express</li>
+                <li>Digital Communications and Networks</li>
+                <li>IET Wireless Sensor Systems</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="skills" class="content-section skills-section" aria-labelledby="skills-title">
+      <div class="section-rail">
+        <p class="section-number">10</p>
+        <p class="section-label">Toolkit</p>
+      </div>
+      <div class="section-body">
+        <div class="section-heading">
+          <div>
+            <h2 id="skills-title">Technical toolkit</h2>
+            <p>Software and systems tools used in my research.</p>
+          </div>
+        </div>
+        <div class="skill-groups">
+          <div><span>Languages</span><p>Python · C/C++ · Java · JavaScript · SQL</p></div>
+          <div><span>ML &amp; vision</span><p>PyTorch · TensorFlow · OpenCV · scikit-learn · Deep learning</p></div>
+          <div><span>Systems</span><p>FastAPI · Docker · Git · Linux · PostgreSQL · AWS</p></div>
+          <div><span>Applications</span><p>Robotics · RGB-D sensing · UGV/UAS · Federated learning · Multi-agent AI</p></div>
+        </div>
+      </div>
+    </section>
+
+    <section id="visitors" class="content-section visitors-section" aria-labelledby="visitors-title">
+      <div class="section-rail">
+        <p class="section-number">11</p>
+        <p class="section-label">Visitors</p>
+      </div>
+      <div class="section-body">
+        <div class="section-heading">
+          <div>
+            <h2 id="visitors-title">Visitors from around the world.</h2>
+            <p>Approximate visitor locations shown by the site widget.</p>
+          </div>
+        </div>
+
+        <div class="visitor-panel">
+          <div class="visitor-copy">
+            <p class="mini-label">Site activity</p>
+            <p>Visitor locations are shown through an external MapMyVisitors widget.</p>
+            <a class="text-link" href="https://mapmyvisitors.com/" target="_blank" rel="noopener">Open visitor map <span aria-hidden="true">↗</span></a>
+          </div>
+          <div class="visitor-widget" aria-label="Visitor map">
+            <script type="text/javascript" id="mapmyvisitors" src="https://mapmyvisitors.com/map.js?d=oJWiLhPomd3az_WXEU7Akk9vpFpbz7XXuJFgW2p4eR8&amp;cl=ffffff&amp;w=a"></script>
+            <noscript><a href="https://mapmyvisitors.com/" target="_blank" rel="noopener">View the visitor map</a></noscript>
+          </div>
+        </div>
+      </div>
     </section>
   </main>
+
+  <footer class="site-footer">
+    <div class="footer-shell">
+      <p>© <span id="year"></span> Dhe Yeong Tchalla</p>
+    </div>
+  </footer>
 
   <script>
     document.getElementById('year').textContent = new Date().getFullYear();
