@@ -613,12 +613,41 @@
         </div>
 
         <div class="visitor-panel">
-          <div class="visitor-copy">
-            <p class="mini-label">Site activity</p>
-            <p>Visitor locations are shown through an external MapMyVisitors widget.</p>
-            <a class="text-link" href="https://mapmyvisitors.com/" target="_blank" rel="noopener">Open visitor map <span aria-hidden="true">↗</span></a>
+          <div class="visitor-summary" aria-label="Live visitor summary">
+            <div class="visitor-summary-heading">
+              <p class="mini-label">Live activity</p>
+              <span class="visitor-live-status"><span aria-hidden="true"></span>Live</span>
+            </div>
+
+            <div class="visitor-total">
+              <strong id="visitor-total-value">…</strong>
+              <span id="visitor-total-label">Loading pageviews</span>
+            </div>
+
+            <div class="visitor-country-heading">
+              <span>Visits by country</span>
+              <span>Map locations</span>
+            </div>
+            <ul id="visitor-country-list" class="visitor-country-list" aria-live="polite">
+              <li class="visitor-country-placeholder">Loading live country activity…</li>
+            </ul>
+
+            <p class="visitor-note">Counts come from the live MapMyVisitors widget. They represent recorded pageviews and may include repeat visits.</p>
+            <a class="text-link visitor-dashboard-link" href="https://mapmyvisitors.com/web/1c59a" target="_blank" rel="noopener">Open full country breakdown <span aria-hidden="true">↗</span></a>
           </div>
           <div class="visitor-widget" aria-label="Visitor map">
+            <script>
+              window.__visitorWidgetPayloads = [];
+              (function () {
+                var nativeEval = window.eval;
+                window.eval = function (payload) {
+                  if (typeof payload === 'string' && payload.indexOf('profile_link') !== -1 && payload.indexOf('new Map') !== -1) {
+                    window.__visitorWidgetPayloads.push(payload);
+                  }
+                  return nativeEval.call(window, payload);
+                };
+              }());
+            </script>
             <script type="text/javascript" id="mapmyvisitors" src="https://mapmyvisitors.com/map.js?d=oJWiLhPomd3az_WXEU7Akk9vpFpbz7XXuJFgW2p4eR8&amp;cl=ffffff&amp;w=a"></script>
             <noscript><a href="https://mapmyvisitors.com/" target="_blank" rel="noopener">View the visitor map</a></noscript>
           </div>
@@ -635,6 +664,143 @@
 
   <script>
     document.getElementById('year').textContent = new Date().getFullYear();
+
+    (function () {
+      var totalValue = document.getElementById('visitor-total-value');
+      var totalLabel = document.getElementById('visitor-total-label');
+      var countryList = document.getElementById('visitor-country-list');
+      var payloadIndex = 0;
+      var countryCodes = {
+        'United States': 'US',
+        'United States of America': 'US',
+        'Canada': 'CA',
+        'Mexico': 'MX',
+        'United Kingdom': 'GB',
+        'South Korea': 'KR',
+        'Republic of Korea': 'KR',
+        'China': 'CN',
+        'Japan': 'JP',
+        'India': 'IN',
+        'Portugal': 'PT',
+        'Poland': 'PL',
+        'Sweden': 'SE',
+        'Netherlands': 'NL',
+        'Australia': 'AU',
+        'Russia': 'RU',
+        'Spain': 'ES',
+        'Iraq': 'IQ',
+        'Germany': 'DE',
+        'France': 'FR',
+        'Brazil': 'BR',
+        'Ghana': 'GH',
+        'Nigeria': 'NG',
+        'Unknown location': 'UN'
+      };
+      var countries = {};
+
+      function flagEmoji(code) {
+        if (!code || code.length !== 2 || code === 'UN') {
+          return '🌐';
+        }
+        return code.toUpperCase().replace(/[A-Z]/g, function (letter) {
+          return String.fromCodePoint(letter.charCodeAt(0) + 127397);
+        });
+      }
+
+      function countryFromLocation(location) {
+        var parts = location.split(',').map(function (part) { return part.trim(); });
+        var country = parts[parts.length - 1] || 'Unknown location';
+        if (country.toLowerCase() === 'unknown location') {
+          return 'Unknown location';
+        }
+        return country;
+      }
+
+      function renderCountries() {
+        var items = Object.keys(countries).map(function (key) { return countries[key]; });
+        items.sort(function (a, b) {
+          return b.count - a.count || a.name.localeCompare(b.name);
+        });
+
+        if (!items.length) {
+          countryList.replaceChildren();
+          var placeholder = document.createElement('li');
+          placeholder.className = 'visitor-country-placeholder';
+          placeholder.textContent = 'Country activity will appear when the live map finishes loading.';
+          countryList.appendChild(placeholder);
+          return;
+        }
+
+        countryList.replaceChildren();
+        items.slice(0, 8).forEach(function (item) {
+          var row = document.createElement('li');
+          var flag = document.createElement('span');
+          var name = document.createElement('span');
+          var count = document.createElement('strong');
+          flag.className = 'visitor-country-flag';
+          flag.setAttribute('aria-hidden', 'true');
+          flag.textContent = flagEmoji(item.code);
+          name.className = 'visitor-country-name';
+          name.textContent = item.name;
+          count.textContent = item.count.toLocaleString();
+          row.append(flag, name, count);
+          countryList.appendChild(row);
+        });
+
+        if (items.length > 8) {
+          var more = document.createElement('li');
+          more.className = 'visitor-country-more';
+          more.textContent = 'More countries are available in the full dashboard.';
+          countryList.appendChild(more);
+        }
+      }
+
+      function readWidgetTotal() {
+        var source = document.querySelector('#mapmyvisitors-widget .mapmyvisitors-visitors');
+        if (!source) {
+          return;
+        }
+        var text = source.textContent.trim();
+        var match = text.match(/[\d,]+/);
+        if (!match) {
+          return;
+        }
+        totalValue.textContent = match[0];
+        totalLabel.textContent = /pageviews?/i.test(text) ? 'total pageviews' : 'total visits';
+      }
+
+      function readWidgetPayloads() {
+        var payloads = window.__visitorWidgetPayloads || [];
+        while (payloadIndex < payloads.length) {
+          var payload = payloads[payloadIndex++];
+          var markerPattern = /name:\s*"([\d,]+)\s+(?:recent\s+)?visits?\s+from\s+([^"]+)"/g;
+          var marker;
+          while ((marker = markerPattern.exec(payload)) !== null) {
+            var name = countryFromLocation(marker[2]);
+            var key = name.toLowerCase();
+            if (!countries[key]) {
+              countries[key] = { name: name, code: countryCodes[name] || 'UN', count: 0 };
+            }
+            countries[key].count += Number(marker[1].replace(/,/g, ''));
+          }
+        }
+        renderCountries();
+        readWidgetTotal();
+      }
+
+      var observer = new MutationObserver(readWidgetTotal);
+      var widget = document.getElementById('mapmyvisitors');
+      if (widget && widget.parentElement) {
+        observer.observe(widget.parentElement, { childList: true, subtree: true, characterData: true });
+      }
+
+      var refresh = window.setInterval(readWidgetPayloads, 500);
+      window.setTimeout(function () {
+        window.clearInterval(refresh);
+        readWidgetPayloads();
+      }, 15000);
+      readWidgetPayloads();
+    }());
   </script>
 </body>
 </html>
