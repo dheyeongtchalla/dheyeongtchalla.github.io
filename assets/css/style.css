@@ -417,6 +417,14 @@ h2 {
   letter-spacing: -0.045em;
 }
 
+.heading-emoji {
+  display: inline-block;
+  margin-left: 10px;
+  font-size: 0.8em;
+  line-height: 1;
+  vertical-align: 0.08em;
+}
+
 .about-section h2 {
   max-width: 620px;
 }
