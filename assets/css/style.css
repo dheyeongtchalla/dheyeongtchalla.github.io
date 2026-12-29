@@ -695,6 +695,10 @@ h2 {
   background: var(--accent);
 }
 
+.figure-badge-conference {
+  background: #3d4f8d;
+}
+
 .figure-badge-thesis {
   background: #6a4c96;
 }
