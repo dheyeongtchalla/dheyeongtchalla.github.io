@@ -614,14 +614,9 @@
 
         <div class="visitor-panel">
           <div class="visitor-summary" aria-label="Live visitor summary">
-            <div class="visitor-summary-heading">
-              <p class="mini-label">Live activity</p>
-              <span class="visitor-live-status"><span aria-hidden="true"></span>Live</span>
-            </div>
-
-            <div class="visitor-total">
-              <strong id="visitor-total-value">…</strong>
-              <span id="visitor-total-label">Loading pageviews</span>
+            <div class="visitor-total" hidden>
+              <strong id="visitor-total-value"></strong>
+              <span id="visitor-total-label"></span>
             </div>
 
             <div class="visitor-country-heading">
@@ -668,6 +663,7 @@
     (function () {
       var totalValue = document.getElementById('visitor-total-value');
       var totalLabel = document.getElementById('visitor-total-label');
+      var totalCard = totalValue.parentElement;
       var countryList = document.getElementById('visitor-country-list');
       var payloadIndex = 0;
       var countryCodes = {
@@ -767,6 +763,7 @@
         }
         totalValue.textContent = match[0];
         totalLabel.textContent = /pageviews?/i.test(text) ? 'total pageviews' : 'total visits';
+        totalCard.hidden = false;
       }
 
       function readWidgetPayloads() {

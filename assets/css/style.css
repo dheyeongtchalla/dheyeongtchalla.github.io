@@ -1012,37 +1012,6 @@ h2 {
   border-top: 2px solid var(--ink-strong);
 }
 
-.visitor-summary-heading {
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  gap: 12px;
-  padding-top: 13px;
-}
-
-.visitor-summary-heading .mini-label {
-  margin-bottom: 0;
-}
-
-.visitor-live-status {
-  display: inline-flex;
-  align-items: center;
-  gap: 6px;
-  color: var(--teal-dark);
-  font-size: 10px;
-  font-weight: 700;
-  letter-spacing: 0.08em;
-  text-transform: uppercase;
-}
-
-.visitor-live-status span {
-  width: 7px;
-  height: 7px;
-  background: #2aa36b;
-  border-radius: 50%;
-  box-shadow: 0 0 0 3px #e1f4e9;
-}
-
 .visitor-total {
   display: flex;
   align-items: baseline;
